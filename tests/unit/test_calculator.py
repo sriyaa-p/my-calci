@@ -28,6 +28,34 @@ class TestBasicOperations:
         assert subtract(-5, -3) == -2
         assert subtract(-10, 4) == -14
 
+class TestMultiplyDivide:
+    """Test multiplication and division."""
+
+    def test_multiply_positive_numbers(self):
+        """Test multiplication."""
+        assert multiply(2, 3) == 6
+        assert multiply(7,8) == 56
+    
+    def test_multiply_by_zero(self):
+        """Test multiplication by zero."""
+        assert multiply(0, 5) == 0
+        assert multiply(7, 0) == 0
+
+    def test_multiply_negative_numbers(self):
+        """Test multiplication with negative numbers."""
+        assert multiply(-2, 3) == -6
+        assert multiply(-4, -5) == 20
+
+    def test_divide_positive_numbers(self):
+        """Test division."""
+        assert divide(6, 3) == 2
+        assert divide(15, 3) == 5
+    
+    def test_divide_negative_numbers(self):
+        """Test division with negative numbers."""
+        assert divide(-6, 3) == -2
+        assert divide(-15, -5) == 3
+
 class TestMultiplyDivideWithValidation:
     """Test multiplication and division with input validation."""
     
