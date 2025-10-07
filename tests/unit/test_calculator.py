@@ -54,7 +54,7 @@ class TestMultiplyDivide:
     def test_divide_negative_numbers(self):
         """Test division with negative numbers."""
         assert divide(-6, 3) == -2
-        assert divide(-15, -3) == 5
+        assert divide(-15, -5) == 3
 
 class TestMultiplyDivideWithValidation:
     """Test multiplication and division with input validation."""
